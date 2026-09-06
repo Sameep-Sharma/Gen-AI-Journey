@@ -1,1 +1,3 @@
 # Gen-AI-Journey
+ig i will just update here whatever i will learn......
+let's see how far i can go
